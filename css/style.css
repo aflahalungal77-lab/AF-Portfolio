@@ -25,3 +25,7 @@ body.dark .focus-panel{background:linear-gradient(135deg,#203849,#26333d)}body.d
 body.dark .contact-note{background:linear-gradient(145deg,#192b37,#202c32);border-color:#334957}body.dark .contact-note p{color:#c8e0ed}body.dark .note-mark{color:#9bc9e3}
 body.dark .contact-form input,body.dark .contact-form textarea{background:#192b37;border-color:#344957;color:#edf4f7}body.dark .contact-form input:focus,body.dark .contact-form textarea:focus{border-color:#82b7d5;box-shadow:0 0 0 3px rgba(130,183,213,.12)}
 body.dark .theme-toggle,body.dark .back-top{background:#192b37;border-color:#344957;color:#cde5f1}body.dark .nav-menu{background:#192b37;border-color:#344957}body.dark .footer{border-color:#2b3c49}
+
+/* Keep desktop navigation links free of a highlight strip */
+body.dark .nav-menu{background:transparent;border-color:transparent}
+@media(max-width:700px){body.dark .nav-menu{background:#192b37;border-color:#344957}}
